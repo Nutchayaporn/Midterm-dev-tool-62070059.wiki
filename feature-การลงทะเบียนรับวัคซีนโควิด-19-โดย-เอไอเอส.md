@@ -1,8 +1,10 @@
 # [Project Management ของโปรเจค](https://github.com/Nutchayaporn/Midterm-dev-tool-62070059/projects/1)
 # การรันต่างๆ
-### frontend
+
+1. clone project `https://github.com/Nutchayaporn/Midterm-dev-tool-62070059.git`
 1.  คำสั่ง `docker compose up -d`
 1.  ไปที่ [http://localhost:3001/](http://localhost:3001/)
+1.  ไปที่ [http://localhost:9090/](http://localhost:9090/)
 
 # User flow
 ![2022-05-10 (5)](https://user-images.githubusercontent.com/54405491/167570468-4c316bfe-30ec-4b59-8f66-9b7db7bf026d.png)

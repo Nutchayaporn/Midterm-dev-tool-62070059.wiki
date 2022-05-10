@@ -17,6 +17,7 @@
 * เมื่อกรอกข้อมูลสำเร็จกดลงทะเบียน `ลงทะเบียน` จะเป็นการลงทะเบียนสำเร็จ
 
 # Acceptance Tests
+[กดที่นี้](https://docs.google.com/spreadsheets/d/1xfgrhqyUyXf8_5j22c1vIt0t4QFIrkpLDV81GnsWosA/edit?usp=sharing)
 # Technical
 ### Frontend
 ### Backend
